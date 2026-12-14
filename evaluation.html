@@ -1,9 +1,382 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
-<head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>التقييم وحدود الأمان</title><link rel="stylesheet" href="style.css"></head>
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
+
+    <title>تقييم فعالية التشفير</title>
+    <style>
+        * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Cairo", sans-serif;
+    background: #0b1624;
+    color: #F3EFE5;
+    direction: rtl;
+    line-height: 1.8;
+    padding: 25px;
+}
+
+header {
+    max-width: 1100px;
+    margin: 20px auto 35px;
+    padding: 25px;
+    background: #132338;
+    border: 1px solid #234063;
+    border-radius: 12px;
+}
+
+header h1 {
+    color: #eab308;
+    font-size: 28px;
+    font-weight: 800;
+    margin-bottom: 8px;
+    text-align: center;
+}
+
+header p {
+    color: #38bdf8;
+    font-size: 15px;
+    text-align: center;
+}
+.top-link {
+    max-width: 1100px;
+    margin: 20px auto 10px;
+    text-align: right;
+}
+
+.top-link a {
+    color: #38bdf8;
+    text-decoration: none;
+    font-size: 15px;
+    font-weight: 700;
+}
+
+.top-link a:hover {
+    color: #eab308;
+}
+
+section {
+    max-width: 1100px;
+    margin: 0 auto 25px;
+    padding: 25px;
+    background: #132338;
+    border: 1px solid #234063;
+    border-radius: 12px;
+}
+
+section h2 {
+    color: #38bdf8;
+    font-size: 22px;
+    font-weight: 700;
+    border-right: 4px solid #eab308;
+    padding-right: 12px;
+    margin-bottom: 20px;
+}
+.cards {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 18px;
+}
+
+.card {
+    background: #0b1b2d;
+    border: 1px solid #234063;
+    border-radius: 10px;
+    padding: 18px;
+}
+
+.card h3 {
+    color: #eab308;
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+.card p {
+    color: #dbe4ee;
+    font-size: 14px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+    background: #0b1b2d;
+}
+
+th, td {
+    padding: 14px;
+    border: 1px solid #234063;
+    text-align: center;
+}
+
+th {
+    background: #1b3550;
+    color: #eab308;
+    font-size: 16px;
+}
+
+td {
+    color: #dbe4ee;
+    font-size: 14px;
+}
+
+.conclusion {
+    background: #0b1b2d;
+    border-right: 4px solid #eab308;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+.conclusion p {
+    color: #dbe4ee;
+    font-size: 15px;
+    margin-bottom: 15px;
+}
+
+.conclusion h3 {
+    color: #38bdf8;
+    margin-bottom: 10px;
+}
+
+.conclusion ul {
+    padding-right: 25px;
+}
+
+.conclusion li {
+    color: #dbe4ee;
+    margin-bottom: 6px;
+}
+footer {
+    max-width: 1100px;
+    margin: 30px auto 0;
+    padding: 18px;
+    text-align: center;
+    color: #38bdf8;
+    font-size: 13px;
+    border-top: 1px solid #234063;
+}
+@media (max-width: 650px) {
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+    body {
+        padding: 12px;
+    }
+
+    section {
+        padding: 18px;
+    }
+
+    header h1 {
+        font-size: 22px;
+    }
+}
+.card {
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-6px);
+    border-color: #eab308;
+}
+section {
+    transition: border-color 0.3s ease;
+}
+
+section:hover {
+    border-color: #38bdf8;
+}
+#toggleBtn {
+    background: #eab308;
+    color: #0b1624;
+    border: none;
+    border-radius: 5px;
+    padding: 4px 10px;
+    font-family: 'Cairo', sans-serif;
+    font-size: 11px;
+    font-weight: 700;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+#toggleBtn:hover {
+    background: #38bdf8;
+    transform: translateY(-3px);
+}
+</style>
+</head>
+
 <body>
-<nav class="nav"><a href="index.html">العودة للرئيسية</a></nav>
-<header><h1>حدود التشفير وفصل القاعدة</h1></header>
-<main><section><h2>ما الذي لا يحلّه التشفير وحده؟</h2><div class="pages"><div class="card"><h3>كلمات مرور ضعيفة</h3><p>يتطلب تصميم قوى كلمات المرور والتحقق متعدد العوامل.</p></div><div class="card"><h3>SQL Injection</h3><p>يجب استخدام استعلامات مبرمجة وعمليات تنظيف وتصاريح مناسبة.</p></div><div class="card"><h3>الثغرات البرمجية</h3><p>التشفير لا يعالج أخطاء البرمجة أو صلاحيات الخادم غير الصحيحة.</p></div></div></section></main>
+    <div class="top-link">
+    <a href="index.html">← العودة إلى الصفحة الرئيسية</a>
+</div>
+
+<header>
+
+    <h1>تقييم فعالية التشفير وفصل قاعدة البيانات</h1>
+
+    <p>
+        تحليل دور تقنيات الحماية في تعزيز أمن تطبيقات الويب
+    </p>
+
+</header>
+
+<main>
+
+    <section>
+
+        <h2>مقدمة التقييم</h2>
+
+        <p>
+            يهدف هذا التقييم إلى دراسة دور التشفير
+            وفصل قاعدة البيانات في تعزيز أمن تطبيقات الويب،
+            من خلال تحليل أهمية كل تقنية في حماية البيانات
+            وتقليل المخاطر الأمنية.
+        </p>
+
+    </section>
+
+ 
+<section>
+
+    <h2>معايير التقييم</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>سرية البيانات</h3>
+            <p>
+                قياس مدى قدرة التشفير على حماية المعلومات
+                ومنع قراءتها من الأشخاص غير المصرح لهم.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>تنظيم الوصول</h3>
+            <p>
+                تقييم دور فصل قاعدة البيانات في تنظيم
+                صلاحيات الوصول إلى المعلومات.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>أمان الاتصال</h3>
+            <p>
+                دراسة مدى حماية البيانات أثناء انتقالها
+                بين العميل والخادم.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>سهولة الصيانة</h3>
+            <p>
+                تقييم سهولة تحديث النظام وإدارة مكوناته
+                دون التأثير على بقية الأجزاء.
+            </p>
+        </div>
+
+    </div>
+
+</section>
+
+<section>
+
+    <h2>نتائج التقييم والمقارنة</h2>
+
+    <table>
+
+        <thead>
+            <tr>
+                <th>عنصر المقارنة</th>
+                <th>التشفير</th>
+                <th>فصل قاعدة البيانات</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            <tr>
+                <td>الهدف</td>
+                <td>حماية سرية البيانات</td>
+                <td>تنظيم الوصول إلى البيانات</td>
+            </tr>
+
+            <tr>
+                <td>طريقة الحماية</td>
+                <td>تحويل البيانات إلى صيغة مشفرة</td>
+                <td>فصل تخزين البيانات عن واجهة المستخدم</td>
+            </tr>
+
+            <tr>
+                <td>الفائدة</td>
+                <td>تقليل إمكانية قراءة البيانات دون تصريح</td>
+                <td>تقليل الوصول المباشر إلى قاعدة البيانات</td>
+            </tr>
+        </tbody>
+
+    </table>
+
+</section>
+
+<section>
+
+    <h2>الخلاصة والتوصيات</h2>
+
+    <div class="conclusion">
+
+        <p>
+            يوضح التقييم أن التشفير وفصل قاعدة البيانات
+            يؤديان دورًا مهمًا في تعزيز أمن تطبيقات الويب.
+            فالتشفير يساعد على حماية سرية المعلومات،
+            بينما يساهم فصل قاعدة البيانات في تنظيم
+            الوصول إليها وتقليل المخاطر الأمنية.
+        </p>
+
+        <h3>التوصيات <button id="toggleBtn">عرض التوصيات</button> </h3>
+
+        <ul id="recommendations" style="display: none;">
+            <li>استخدام خوارزميات تشفير موثوقة.</li>
+            <li>تنظيم صلاحيات الوصول إلى قاعدة البيانات.</li>
+            <li>تأمين الاتصال بين العميل والخادم.</li>
+            <li>إجراء تحديثات واختبارات أمنية دورية.</li>
+        </ul>
+
+    </div>
+
+</section>
+
+</main>
+<footer>
+
+    <p>مشروع البرمجة | تقييم فعالية التشفير وفصل قاعدة البيانات</p>
+
+</footer>
+
+<script>
+    const button = document.getElementById("toggleBtn");
+    const recommendations = document.getElementById("recommendations");
+
+    button.addEventListener("click", function () {
+
+        if (recommendations.style.display === "none") {
+            recommendations.style.display = "block";
+            button.textContent = "إخفاء التوصيات";
+        } else {
+            recommendations.style.display = "none";
+            button.textContent = "عرض التوصيات";
+        }
+
+    });
+</script>
+
 </body>
-</html>
+
+</html> 

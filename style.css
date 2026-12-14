@@ -7,7 +7,7 @@
 body {
     background: linear-gradient(135deg, #0b1624, #101f32);
     color: #f1f5f9;
-    font-family: Arial, sans-serif;
+    font-family: 'Cairo', sans-serif;
     direction: rtl;
     line-height: 1.8;
 }

@@ -1,52 +1,208 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>مجلة الهيكلية ثلاثية الطبقات لتطبيقات الويب</title>
+
     <link rel="stylesheet" href="style.css">
 </head>
-<body>
-    <nav class="nav">
-        <a href="index.html">الرئيسية</a>
-        <a href="layers.html">الطبقات الثلاث</a>
-        <a href="requests.html">GET/POST و API</a>
-        <a href="security.html">HTTPS والأمان</a>
-        <a href="evaluation.html">التقييم</a>
-    </nav>
 
-    <header>
-        <span>CRAP</span>
-        <h1>مجلة الهيكلية ثلاثية الطبقات لتطبيقات الويب</h1>
-        <p>دليل مبسط لفهم طبقات تطبيق الويب، وطلبات البيانات، وأمان المعلومات.</p>
-    </header>
+<body>
+
+    <nav class="nav">
+
+    <a href="index.html" class="logo">
+    <span class="logo-number">404</span>
+    <span class="logo-divider"></span>
+    <span class="logo-name">NOT FOUND</span>
+</a>
+
+    <div class="nav-links">
+
+        <a href="index.html" class="active">
+            <span>01</span>
+            الرئيسية
+        </a>
+
+        <a href="layers.html">
+            <span>02</span>
+            الهيكلية
+        </a>
+
+        <a href="requests.html">
+            <span>03</span>
+            آليات الاتصال
+        </a>
+
+        <a href="security.html">
+            <span>04</span>
+            أمن البيانات
+        </a>
+
+        <a href="http-https.html">
+            <span>05</span>
+            HTTP & HTTPS
+        </a>
+
+    </div>
+
+</nav>
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <span class="hero-tag">WEB DEVELOPMENT PROJECT</span>
+
+        <h1>
+            الهيكلية ثلاثية الطبقات
+            <span>في تطبيقات الويب</span>
+        </h1>
+
+        <p>
+    رحلة داخل بنية تطبيقات الويب، نتعرّف فيها على كيفية
+    تنظيم الطبقات الثلاث، وآليات انتقال البيانات والتواصل
+    بينها، ودور كل طبقة في معالجة البيانات وتأمينها.
+</p>
+
+        <a href="#project-pages" class="hero-btn">اكتشف المشروع ←</a>
+
+    </div>
+
+    <div class="architecture-visual">
+
+    <div class="layer-card presentation">
+        <span>01</span>
+        <h3>Presentation Layer</h3>
+        <p>واجهة المستخدم</p>
+    </div>
+
+    <div class="layer-card application">
+        <span>02</span>
+        <h3>Application Layer</h3>
+        <p>معالجة البيانات</p>
+    </div>
+
+    <div class="layer-card database">
+        <span>03</span>
+        <h3>Data Layer</h3>
+        <p>تخزين البيانات</p>
+    </div>
+
+</div>
+
+</section>
+
+<section id="project-pages"></section>
 
     <main>
+
         <section>
             <h2>استكشف موضوعات المشروع</h2>
+
             <div class="pages">
+
                 <div class="card">
                     <h3>1. الطبقات الثلاث لتطبيق الويب</h3>
-                    <p>الواجهة الأمامية، الخلفية، وقاعدة البيانات، ومكان تخزين البيانات الحساسة.</p>
-                    <a href="layers.html">افتح الصفحة</a>
+                    <p>
+                        الواجهة الأمامية، الخلفية، وقاعدة البيانات،
+                        ومكان تخزين البيانات الحساسة.
+                    </p>
+                    <a href="layers.html">تعرّف على الطبقات</a>
                 </div>
+
                 <div class="card">
                     <h3>2. دورة الطلب والاستجابة و API</h3>
-                    <p>إزاي العميل والخادم بيتواصلوا، والفرق بين GET و POST ودور API.</p>
-                    <a href="requests.html">افتح الصفحة</a>
+                    <p>
+                        إزاي العميل والخادم بيتواصلوا，
+                        والفرق بين GET و POST ودور API.
+                    </p>
+                    <a href="requests.html">اكتشف آلية الاتصال</a>
                 </div>
+
                 <div class="card">
                     <h3>3. HTTP مقابل HTTPS وفصل القاعدة</h3>
-                    <p>تأثير HTTPS في حماية البيانات، وإزاي التشفير وفصل القاعدة بيمنعوا الوصول المباشر.</p>
-                    <a href="security.html">افتح الصفحة</a>
+                    <p>
+                        تأثير HTTPS في حماية البيانات，
+                        وإزاي التشفير وفصل القاعدة بيمنعوا الوصول المباشر.
+                    </p>
+                    <a href="security.html"> تعرّف على وسائل الحماية</a>
                 </div>
+
                 <div class="card">
-                    <h3>4. حدود التشفير وفصل القاعدة</h3>
-                    <p>إيه اللي مش بيتحل بالتشفير لوحده؟ زي الباسورد الضعيف، الثغرات، و SQL Injection.</p>
-                    <a href="evaluation.html">افتح الصفحة</a>
+                    <h3>4. الفرق بين HTTP و HTTPS</h3>
+                    <p>
+                        ما الفرق بين الاتصال العادي والاتصال المشفّر？
+                        وكيف تحمي HTTPS البيانات أثناء انتقالها؟
+                    </p>
+                    <a href="http-https.html">اكتشف الفرق</a>
                 </div>
+
             </div>
         </section>
+
     </main>
+
+    <footer class="footer">
+
+    <div class="footer-content">
+
+        <div class="footer-about">
+            <h2>404 <span>: NOT FOUND</span></h2>
+
+            <p>
+                مشروع تعليمي يستكشف الهيكلية ثلاثية الطبقات
+                وآليات الاتصال وأمن البيانات في تطبيقات الويب.
+            </p>
+        </div>
+
+
+        <div class="footer-team">
+
+            <h3>فريق العمل | THE TEAM</h3>
+
+            <p>Yasmin Hussein Osman</p>
+            <p>Sama Mahmoud AboZaid</p>
+            <p>Salma Hesham El Shehat</p>
+            <p>Salma Mohamed Mohamed</p>
+            <p>Toqa Magdy Hussein</p>
+            
+        </div>
+
+
+        <div class="footer-evaluation">
+
+            <h3>تقييم المشروع | EVALUATION</h3>
+
+            <p>
+                اطّلع على تقييم المشروع وتحليل نتائجه.
+            </p>
+
+            <a href="evaluation.html">استكشف التقييم ←</a>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-supervisor">
+
+        <span>UNDER THE SUPERVISION OF</span>
+        <p>Ms. Fatma Mohamed</p>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>© 2026 404 : NOT FOUND — All Rights Reserved</p>
+
+    </div>
+
+</footer>
 </body>
+
 </html>

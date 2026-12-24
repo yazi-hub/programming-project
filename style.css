@@ -633,25 +633,40 @@ main {
 }
 @media (max-width: 768px) {
 
+       /* Mobile Navbar */
+
     .nav {
         flex-direction: column;
-        gap: 12px;
+        align-items: center;
+        gap: 15px;
         padding: 15px 10px;
+    }
+
+    .logo {
+        align-self: center;
     }
 
     .nav-links {
         width: 100%;
         display: flex;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 5px;
+        flex-wrap: nowrap;
+        justify-content: flex-start;
+        gap: 8px;
+        overflow-x: auto;
+        padding: 5px 3px 10px;
+        scrollbar-width: none;
+    }
+
+    .nav-links::-webkit-scrollbar {
+        display: none;
     }
 
     .nav-links a {
+        flex-shrink: 0;
+        white-space: nowrap;
         font-size: 13px;
-        padding: 7px 9px;
+        padding: 8px 10px;
     }
-    /* Mobile Hero */
 
     .hero {
         min-height: auto;

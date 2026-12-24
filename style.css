@@ -188,22 +188,6 @@ main {
 /* Mobile Responsive Design */
 @media (max-width: 700px) {
 
-    /* Navigation */
-    .nav {
-        flex-wrap: nowrap;
-        justify-content: flex-start;
-        overflow-x: auto;
-        gap: 10px;
-        padding: 12px;
-    }
-
-    .nav a {
-        white-space: nowrap;
-        padding: 9px 16px;
-        font-size: 14px;
-        flex-shrink: 0;
-    }
-
     /* Main Header */
     header {
         padding: 40px 15px;
@@ -633,28 +617,38 @@ main {
 }
 @media (max-width: 768px) {
 
-       /* Mobile Navbar */
+    /* Mobile Navbar */
 
     .nav {
+        display: flex;
         flex-direction: column;
         align-items: center;
-        gap: 15px;
-        padding: 15px 10px;
+        justify-content: center;
+        gap: 12px;
+        padding: 12px 10px;
+        overflow: visible;
     }
 
     .logo {
-        align-self: center;
+        display: flex;
+        justify-content: center;
+        padding: 5px;
+        border: none;
+        width: fit-content;
     }
 
     .nav-links {
-        width: 100%;
         display: flex;
         flex-wrap: nowrap;
         justify-content: flex-start;
-        gap: 8px;
+        align-items: center;
+        width: 100%;
+        gap: 18px;
         overflow-x: auto;
-        padding: 5px 3px 10px;
+        overflow-y: hidden;
+        padding: 5px 12px 12px;
         scrollbar-width: none;
+        -webkit-overflow-scrolling: touch;
     }
 
     .nav-links::-webkit-scrollbar {
@@ -662,10 +656,10 @@ main {
     }
 
     .nav-links a {
-        flex-shrink: 0;
+        flex: 0 0 auto;
         white-space: nowrap;
-        font-size: 13px;
-        padding: 8px 10px;
+        font-size: 14px;
+        padding: 8px 5px;
     }
 
     .hero {
